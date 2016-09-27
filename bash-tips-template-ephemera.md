@@ -8,7 +8,9 @@ exec /bin/tcsh
 
 history of atlases for neuroimaging via minc
 ```https://en.wikibooks.org/wiki/MINC/Atlases/Atlases/History```
+
 ```http://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009```
+
 ```http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27```
 
 Civet details
