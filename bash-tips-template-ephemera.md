@@ -1,10 +1,5 @@
-get shell
-
-echo $0
-
-change shell to c shell
-
-exec /bin/tcsh
+get shell ---  echo $0
+change shell to c shell  ---  exec /bin/tcsh
 
 history of atlases for neuroimaging via minc
 https://en.wikibooks.org/wiki/MINC/Atlases/Atlases/History
