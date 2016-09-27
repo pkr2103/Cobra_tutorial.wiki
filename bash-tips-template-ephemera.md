@@ -12,3 +12,6 @@ http://www.bic.mni.mcgill.ca/ServicesSoftware/BasicUsageOfCIVET
 Freesurfer transform from MNI305 voxel to ICBM 152 voxel
 http://freesurfer.net/fswiki/CoordinateSystems
 
+Afni ConvertSurface -- https://afni.nimh.nih.gov/pub/dist/doc/program_help/ConvertSurface.html
+
+
